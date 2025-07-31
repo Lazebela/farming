@@ -1,0 +1,350 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body
+{
+    background-color: white;
+    
+}
+
+.menu-container
+{
+    
+     border: 2px solid red;
+     font-family: Arial, Helvetica, sans-serif;
+     font-size: 30px;
+     font-weight: 500;
+     height: 150px;
+     text-align: center;
+     padding: 50px;
+     word-spacing: 30px;
+     
+}
+.menu-container >a
+{
+  text-decoration: none;
+}
+.introduction-container
+{
+  height: 500px;
+  border: 2px solid blue;
+  display: flex;
+}
+.intro-container
+{
+   background-color:green;
+   color: whitesmoke;
+   height: 500px;
+   flex-basis: 70%;
+   border: 2px solid red;
+   padding: 30px;
+     
+}
+.intro-container >h1
+{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+}
+.intro-container >p
+{
+  font-family:'Times New Roman', Times, serif;
+  font-size: 30px;
+  font-weight: 300;
+  
+}
+
+.intro-container >button
+{
+  height: 100px;
+  width: 300px;
+  margin-top: 100px;
+  border-radius: 20px;
+}
+button >a
+{
+  text-decoration: none;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 40px;
+  color: green;
+}
+.farmer-container
+{
+  border: 5px solid black;
+  flex-basis: 30%;
+  background-color: green;
+  height: 100%;
+  width: 100%;
+  padding: 50px;
+}
+.farmer-container >img
+{
+  height: 400px;
+  width: 330px;
+  border: 10px solid white;
+  border-radius: 30px;
+  
+}
+span
+{
+  
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 50px;
+  font-weight: 600;
+  text-align: center;
+}
+.sect-container
+{
+  display: flex;
+  align-items: center;
+  justify-content:center;
+  gap: 50px;
+  border: 2px solid red;
+  height: 500px;
+}
+.sect-container >.container
+{
+  height: 300px;
+  background-color: white;
+  border-radius: 20px;
+}
+.vegetable-container
+{
+  display: flex;
+  height: 500px;
+  align-items: center;
+  justify-content: center;
+  border:2px solid rgb(28, 171, 116);
+  padding: 30px;
+}
+.text-container
+{
+  height: 500px;
+  width: 100%;
+  background-color: white;
+  flex-basis: 70%;
+  padding: 50px;
+}
+.text-container >h3
+{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 30px;
+  font-weight: 600;
+  text-align: center;
+}
+.text-container >p
+{
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 20px;
+  font-weight: 300;
+  text-align: center;
+}
+.text-container >button
+{
+  height: 100px;
+  width: 300px;
+  border-radius: 20px;
+  border: 2px solid green;
+  margin-top: 150px;
+}
+.image-container
+{
+  height: 500px;
+  width: 500px;
+  border: 2px solid blue;
+}
+.image-container >img
+{
+  height: 100%;
+  width: 100%;
+  border-radius: 20px;
+}
+
+
+.start
+{
+  
+  font-family: Arial, Helvetica, sans-serif;
+ background-color: wheat;
+ border-radius: 100px;
+height: 50px;
+width: 150px;
+ text-align: left top;
+  text-decoration:none;
+ color: green;
+ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ font-size: x-large;
+ font-weight:bold;
+ text-decoration:darkgreen;
+
+ 
+ 
+
+}
+
+.circle
+{
+width: 100px;
+height: 100px;
+border-radius: 50%;
+background-color:green;
+}
+
+
+
+.sect
+{
+    display: flex;
+    word-spacing: 100px;
+}
+
+.word
+{
+    
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: larger;
+    
+}
+
+.task 
+{
+   text-align: center;
+   font-weight: 300;
+   font-family: 'Times New Roman', Times, serif;
+   font-size: x-large;
+   
+}
+.works
+{
+    text-align: center;
+    background-color:rgb(183, 254, 254);
+    font-size: x-large;
+    
+}
+
+
+.image
+{
+image-orientation: flip;
+border-image-outset: 10px;
+}
+
+
+
+.container
+ {
+    width: 300px;
+    height: 300px;
+    border: 0px solid white;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:green;
+    border-radius: 30px;
+  }
+
+  .container img 
+  {
+    height: 100%;
+    width: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: cover;
+    border-radius: 10px; 
+  }
+  .pictures
+  {
+    height: 500px;
+    width: 300px;
+    border: 5px solid wheat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:wheat solid whitesmoke;
+    border-radius:0px;
+  }
+  .pictures img
+  {
+    height: 107%;
+    width: 170%;
+    max-width: 500%;
+    max-height: 500%;
+    object-fit:fill; 
+   
+  }
+ 
+
+  .text-overlay
+  {
+    position:relative;
+      top: 30%;
+      right: 50%;
+      transform: translate(-90%, -90%);
+      color: black;
+      background-color:whitesmoke; 
+      padding: 0px 20px;
+      border-radius: 5px;
+      display: inline;
+  }
+  .farmer
+  {
+    
+    height: 400px;
+    width: 1490px;
+    border: 5px solid wheat;
+    padding:10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:wheat solid whitesmoke;
+    border-radius:0px;
+  }
+  .part
+  {
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: xx-large;
+    font: 100;
+    font-weight: 100;
+  }
+  .text
+  {
+    position:relative;
+      top: 30%;
+      right: 50%;
+      transform: translate(-90%, -90%);
+      color: black;
+      background-color:whitesmoke; 
+      padding: 0px 20px;
+      border-radius: 5px;
+      
+      
+  }
+ .org
+ {
+  text-align: center;
+  color: darkgrey;
+ }
+ 
+
+  
+  .footer
+  {
+    background-color: #333;
+  }
+  .nix
+  {
+    text-align:left;
+    padding-left: 100px;
+    color: #f9f9f9;
+  }
+  .footer1
+  {
+    text-align: center;
+    color: aliceblue;
+  }
+  
